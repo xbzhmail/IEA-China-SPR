@@ -1,0 +1,6 @@
+scenario,comparison,IEA,China,Joint
+Baseline,Leadership (II minus I),-0.74,+1.20,+0.46
+Baseline,Commitment under simultaneous moves (relative to I),0.00,0.00,0.00
+Low-risk,Leadership (II minus I),-0.50,+1.85,+1.35
+Low-risk,Commitment under simultaneous moves (relative to I),+0.42,-1.44,-1.02
+High-elasticity,Leadership (II minus I),-0.24,-0.28,-0.52

@@ -1,0 +1,7 @@
+scenario,rule,comparison_case,same_normal_stocks,same_average_stocks,same_costs
+Baseline,Target and replenishment,III,Yes,Yes,Yes
+Baseline,Minimum release,II,Yes,Yes,Yes
+Low-risk,Target and replenishment,III,Yes,Yes,Yes
+Low-risk,Minimum release,II,Yes,Yes,Yes
+High-elasticity,Target and replenishment,III,Yes,Yes,Yes
+High-elasticity,Minimum release,II,Yes,Yes,Yes
